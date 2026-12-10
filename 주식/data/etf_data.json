@@ -328799,6 +328799,1950 @@
             "amount": 4293006,
             "weight": 0.62
           }
+        ],
+        "2026-11-20": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 50625918,
+            "weight": 7.21
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 50025901,
+            "weight": 7.12
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 49497093,
+            "weight": 7.04
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 70,
+            "amount": 49356034,
+            "weight": 7.02
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 39442746,
+            "weight": 5.61
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 26100984,
+            "weight": 3.72
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 22134205,
+            "weight": 3.15
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 21695026,
+            "weight": 3.09
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 21184905,
+            "weight": 3.02
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 93,
+            "amount": 21148516,
+            "weight": 3.01
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 20819850,
+            "amount": 20819850,
+            "weight": 2.96
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 20719006,
+            "weight": 2.95
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 18882861,
+            "weight": 2.69
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 17428878,
+            "weight": 2.48
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 16724071,
+            "weight": 2.38
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 15371182,
+            "weight": 2.19
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 15211090,
+            "weight": 2.17
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 190,
+            "amount": 13815109,
+            "weight": 1.97
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 13351683,
+            "weight": 1.9
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 14,
+            "amount": 13132127,
+            "weight": 1.87
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 13021684,
+            "weight": 1.85
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 12873402,
+            "weight": 1.83
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 12379267,
+            "weight": 1.76
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 36,
+            "amount": 11348996,
+            "weight": 1.62
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 10940979,
+            "weight": 1.56
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 10833488,
+            "weight": 1.54
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9471621,
+            "weight": 1.35
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 8233764,
+            "weight": 1.17
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 29,
+            "amount": 7544677,
+            "weight": 1.07
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 7514925,
+            "weight": 1.07
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 6899268,
+            "weight": 0.98
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 9,
+            "amount": 6596307,
+            "weight": 0.94
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6130555,
+            "weight": 0.87
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 64,
+            "amount": 5887750,
+            "weight": 0.84
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5828897,
+            "weight": 0.83
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 5765550,
+            "weight": 0.82
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5299225,
+            "weight": 0.75
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 5,
+            "amount": 5161863,
+            "weight": 0.74
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4840402,
+            "weight": 0.69
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 4836731,
+            "weight": 0.69
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 11,
+            "amount": 4580799,
+            "weight": 0.65
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 4516586,
+            "weight": 0.64
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 4452068,
+            "weight": 0.63
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 4115392,
+            "weight": 0.59
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "BENDING SPOONS SPA",
+            "quantity": 61,
+            "amount": 3471552,
+            "weight": 0.49
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "ANTHROPIC PBC-CL A",
+            "quantity": 31,
+            "amount": 3422090,
+            "weight": 0.49
+          }
+        ],
+        "2026-11-23": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 50394355,
+            "weight": 7.31
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 49271306,
+            "weight": 7.15
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 47801793,
+            "weight": 6.93
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 70,
+            "amount": 45755897,
+            "weight": 6.64
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 38254470,
+            "weight": 5.55
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 25357601,
+            "weight": 3.68
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 21510067,
+            "weight": 3.12
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 21325952,
+            "weight": 3.09
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 93,
+            "amount": 20890458,
+            "weight": 3.03
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 20531688,
+            "weight": 2.98
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 20380524,
+            "weight": 2.96
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 19729669,
+            "amount": 19729669,
+            "weight": 2.86
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 18510605,
+            "weight": 2.68
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 17751176,
+            "weight": 2.57
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 16433683,
+            "weight": 2.38
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 16418223,
+            "weight": 2.38
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 14990346,
+            "weight": 2.17
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 190,
+            "amount": 14146082,
+            "weight": 2.05
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 13137037,
+            "weight": 1.91
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 14,
+            "amount": 12915922,
+            "weight": 1.87
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 12702491,
+            "weight": 1.84
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 12637565,
+            "weight": 1.83
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 12104903,
+            "weight": 1.76
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 36,
+            "amount": 11711205,
+            "weight": 1.7
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 10829794,
+            "weight": 1.57
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 10639866,
+            "weight": 1.54
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9404656,
+            "weight": 1.36
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 8360175,
+            "weight": 1.21
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 29,
+            "amount": 8015396,
+            "weight": 1.16
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 7372777,
+            "weight": 1.07
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 7138033,
+            "weight": 1.04
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 9,
+            "amount": 6435606,
+            "weight": 0.93
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6135683,
+            "weight": 0.89
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 64,
+            "amount": 5870728,
+            "weight": 0.85
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 5654798,
+            "weight": 0.82
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5188063,
+            "weight": 0.75
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5118340,
+            "weight": 0.74
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 40,
+            "amount": 5045223,
+            "weight": 0.73
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4703490,
+            "weight": 0.68
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 11,
+            "amount": 4593775,
+            "weight": 0.67
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 4403153,
+            "weight": 0.64
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 4260620,
+            "weight": 0.62
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 4255543,
+            "weight": 0.62
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 4073218,
+            "weight": 0.59
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 31,
+            "amount": 4024995,
+            "weight": 0.58
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "Bending Spoons SpA",
+            "quantity": 61,
+            "amount": 3398891,
+            "weight": 0.49
+          }
+        ],
+        "2026-11-24": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 49793562,
+            "weight": 7.73
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 48256544,
+            "weight": 7.5
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 46175110,
+            "weight": 7.17
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 37490650,
+            "weight": 5.82
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 64,
+            "amount": 36555936,
+            "weight": 5.68
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 21963607,
+            "weight": 3.41
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 20380533,
+            "weight": 3.17
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 20290653,
+            "weight": 3.15
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 19091174,
+            "weight": 2.97
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 40,
+            "amount": 18482975,
+            "weight": 2.87
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 18027038,
+            "weight": 2.8
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 17388814,
+            "amount": 17388814,
+            "weight": 2.7
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 17221248,
+            "weight": 2.68
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 16547948,
+            "weight": 2.57
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 83,
+            "amount": 15906344,
+            "weight": 2.47
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 15264188,
+            "weight": 2.37
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 14097992,
+            "weight": 2.19
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 45,
+            "amount": 13896148,
+            "weight": 2.16
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 12691527,
+            "weight": 1.97
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 12235967,
+            "weight": 1.9
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 11581698,
+            "weight": 1.8
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 162,
+            "amount": 11180875,
+            "weight": 1.74
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 10886446,
+            "weight": 1.69
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 10594009,
+            "weight": 1.65
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 39,
+            "amount": 10049754,
+            "weight": 1.56
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 9475189,
+            "weight": 1.47
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9434489,
+            "weight": 1.47
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 11,
+            "amount": 8801661,
+            "weight": 1.37
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 20,
+            "amount": 7483742,
+            "weight": 1.16
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 7381077,
+            "weight": 1.15
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 58,
+            "amount": 6940510,
+            "weight": 1.08
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 6659418,
+            "weight": 1.03
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 6325703,
+            "weight": 0.98
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6090830,
+            "weight": 0.95
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5114931,
+            "weight": 0.79
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5001687,
+            "weight": 0.78
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 4854661,
+            "weight": 0.75
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4322492,
+            "weight": 0.67
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 40,
+            "amount": 4265964,
+            "weight": 0.66
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 3842759,
+            "weight": 0.6
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 3785262,
+            "weight": 0.59
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 3775532,
+            "weight": 0.59
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 3720794,
+            "weight": 0.58
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 6,
+            "amount": 3719044,
+            "weight": 0.58
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 41,
+            "amount": 3430658,
+            "weight": 0.53
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "Bending Spoons SpA",
+            "quantity": 61,
+            "amount": 3370200,
+            "weight": 0.52
+          }
+        ],
+        "2026-11-25": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 50609339,
+            "weight": 7.29
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 48923768,
+            "weight": 7.05
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 47654139,
+            "weight": 6.87
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 39762559,
+            "weight": 5.73
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 64,
+            "amount": 38958381,
+            "weight": 5.62
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 28803205,
+            "weight": 4.15
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 21659892,
+            "weight": 3.12
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 21592235,
+            "weight": 3.11
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 19870003,
+            "weight": 2.86
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 19506560,
+            "amount": 19506560,
+            "weight": 2.81
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 19145335,
+            "weight": 2.76
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 40,
+            "amount": 18977777,
+            "weight": 2.74
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 83,
+            "amount": 18735138,
+            "weight": 2.7
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 18520018,
+            "weight": 2.67
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 18204501,
+            "weight": 2.62
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 16808418,
+            "weight": 2.42
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 15616515,
+            "weight": 2.25
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 13205497,
+            "weight": 1.9
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 13178609,
+            "weight": 1.9
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 162,
+            "amount": 12974188,
+            "weight": 1.87
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 12822873,
+            "weight": 1.85
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 12679343,
+            "weight": 1.83
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 45,
+            "amount": 12623459,
+            "weight": 1.82
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 11023815,
+            "weight": 1.59
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 39,
+            "amount": 10799500,
+            "weight": 1.56
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 11,
+            "amount": 10450181,
+            "weight": 1.51
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 10053260,
+            "weight": 1.45
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9468591,
+            "weight": 1.37
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 20,
+            "amount": 8991663,
+            "weight": 1.3
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 8378186,
+            "weight": 1.21
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 7635772,
+            "weight": 1.1
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 7182511,
+            "weight": 1.04
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 58,
+            "amount": 6823580,
+            "weight": 0.98
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6246187,
+            "weight": 0.9
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 5963477,
+            "weight": 0.86
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5517264,
+            "weight": 0.8
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5327717,
+            "weight": 0.77
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4856400,
+            "weight": 0.7
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 40,
+            "amount": 4709676,
+            "weight": 0.68
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 4606351,
+            "weight": 0.66
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 4468876,
+            "weight": 0.64
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 4463748,
+            "weight": 0.64
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 6,
+            "amount": 4384654,
+            "weight": 0.63
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 4088735,
+            "weight": 0.59
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "Bending Spoons SpA",
+            "quantity": 61,
+            "amount": 3870770,
+            "weight": 0.56
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 41,
+            "amount": 3707937,
+            "weight": 0.53
+          }
+        ],
+        "2026-11-26": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 51363376,
+            "weight": 7.66
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 49313734,
+            "weight": 7.35
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 47103753,
+            "weight": 7.02
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 39356095,
+            "weight": 5.87
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 64,
+            "amount": 35526672,
+            "weight": 5.3
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 27131834,
+            "weight": 4.04
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 21390648,
+            "weight": 3.19
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 21176152,
+            "weight": 3.16
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 19506913,
+            "amount": 19506913,
+            "weight": 2.91
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 19117980,
+            "weight": 2.85
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 40,
+            "amount": 18965446,
+            "weight": 2.83
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 18757667,
+            "weight": 2.8
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 18169090,
+            "weight": 2.71
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 17794068,
+            "weight": 2.65
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 83,
+            "amount": 17437462,
+            "weight": 2.6
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 15804279,
+            "weight": 2.36
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 14926874,
+            "weight": 2.23
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 13234724,
+            "weight": 1.97
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 45,
+            "amount": 12745221,
+            "weight": 1.9
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 12664226,
+            "weight": 1.89
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 12583702,
+            "weight": 1.88
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 162,
+            "amount": 11924392,
+            "weight": 1.78
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 11431276,
+            "weight": 1.7
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 11072172,
+            "weight": 1.65
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 39,
+            "amount": 10378476,
+            "weight": 1.55
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9543059,
+            "weight": 1.42
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 9509211,
+            "weight": 1.42
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 11,
+            "amount": 9305273,
+            "weight": 1.39
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 20,
+            "amount": 7932401,
+            "weight": 1.18
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 7776805,
+            "weight": 1.16
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 7001228,
+            "weight": 1.04
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 6623453,
+            "weight": 0.99
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 58,
+            "amount": 6380858,
+            "weight": 0.95
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6247854,
+            "weight": 0.93
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5581278,
+            "weight": 0.83
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5176142,
+            "weight": 0.77
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 5139083,
+            "weight": 0.77
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4663590,
+            "weight": 0.7
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 40,
+            "amount": 4188097,
+            "weight": 0.62
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 4063119,
+            "weight": 0.61
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 4064670,
+            "weight": 0.61
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 3987342,
+            "weight": 0.59
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 6,
+            "amount": 3925797,
+            "weight": 0.59
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 3849154,
+            "weight": 0.57
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 41,
+            "amount": 3615424,
+            "weight": 0.54
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "Bending Spoons SpA",
+            "quantity": 61,
+            "amount": 3511742,
+            "weight": 0.52
+          }
+        ],
+        "2026-11-27": [
+          {
+            "code": "AAPL US EQUITY",
+            "name": "Apple Inc",
+            "quantity": 108,
+            "amount": 51563224,
+            "weight": 7.73
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 74,
+            "amount": 48679346,
+            "weight": 7.29
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 139,
+            "amount": 45619266,
+            "weight": 6.84
+          },
+          {
+            "code": "GOOGL US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 105,
+            "amount": 38502593,
+            "weight": 5.77
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 64,
+            "amount": 34891294,
+            "weight": 5.23
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 130,
+            "amount": 26060464,
+            "weight": 3.91
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 27,
+            "amount": 22110281,
+            "weight": 3.31
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 21026883,
+            "weight": 3.15
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 19376979,
+            "amount": 19376979,
+            "weight": 2.9
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 40,
+            "amount": 19127567,
+            "weight": 2.87
+          },
+          {
+            "code": "SPCX US EQUITY",
+            "name": "Space Exploration Technologies Corp",
+            "quantity": 111,
+            "amount": 18993619,
+            "weight": 2.85
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 18885317,
+            "weight": 2.83
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 82,
+            "amount": 18569702,
+            "weight": 2.78
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 44,
+            "amount": 17774447,
+            "weight": 2.66
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 83,
+            "amount": 17038688,
+            "weight": 2.55
+          },
+          {
+            "code": "PLTR US EQUITY",
+            "name": "Palantir Technologies Inc",
+            "quantity": 73,
+            "amount": 16034617,
+            "weight": 2.4
+          },
+          {
+            "code": "TXN US EQUITY",
+            "name": "Texas Instruments Inc",
+            "quantity": 43,
+            "amount": 15599716,
+            "weight": 2.34
+          },
+          {
+            "code": "LLY US EQUITY",
+            "name": "Eli Lilly & Co",
+            "quantity": 7,
+            "amount": 13085336,
+            "weight": 1.96
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 45,
+            "amount": 12646219,
+            "weight": 1.9
+          },
+          {
+            "code": "GEV US EQUITY",
+            "name": "GE Vernova Inc",
+            "quantity": 13,
+            "amount": 12480396,
+            "weight": 1.87
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 27,
+            "amount": 12410817,
+            "weight": 1.86
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 162,
+            "amount": 11848172,
+            "weight": 1.78
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 76,
+            "amount": 11341303,
+            "weight": 1.7
+          },
+          {
+            "code": "XEL US EQUITY",
+            "name": "Xcel Energy Inc",
+            "quantity": 102,
+            "amount": 11108452,
+            "weight": 1.67
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 39,
+            "amount": 10565746,
+            "weight": 1.58
+          },
+          {
+            "code": "NEE US EQUITY",
+            "name": "NextEra Energy Inc",
+            "quantity": 84,
+            "amount": 9633120,
+            "weight": 1.44
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 42,
+            "amount": 9247953,
+            "weight": 1.39
+          },
+          {
+            "code": "MU US EQUITY",
+            "name": "Micron Technology Inc",
+            "quantity": 11,
+            "amount": 8880282,
+            "weight": 1.33
+          },
+          {
+            "code": "DELL US EQUITY",
+            "name": "Dell Technologies Inc",
+            "quantity": 20,
+            "amount": 7977249,
+            "weight": 1.2
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 12,
+            "amount": 7610369,
+            "weight": 1.14
+          },
+          {
+            "code": "KLAC US EQUITY",
+            "name": "KLA Corp",
+            "quantity": 39,
+            "amount": 7027423,
+            "weight": 1.05
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 18,
+            "amount": 6584735,
+            "weight": 0.99
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 58,
+            "amount": 6447403,
+            "weight": 0.97
+          },
+          {
+            "code": "LIN US EQUITY",
+            "name": "Linde PLC",
+            "quantity": 9,
+            "amount": 6339544,
+            "weight": 0.95
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 137,
+            "amount": 5976532,
+            "weight": 0.9
+          },
+          {
+            "code": "CSCO US EQUITY",
+            "name": "Cisco Systems Inc",
+            "quantity": 41,
+            "amount": 5185775,
+            "weight": 0.78
+          },
+          {
+            "code": "ALAB US EQUITY",
+            "name": "Astera Labs Inc",
+            "quantity": 20,
+            "amount": 5111390,
+            "weight": 0.77
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 155,
+            "amount": 4899109,
+            "weight": 0.73
+          },
+          {
+            "code": "CRWV US EQUITY",
+            "name": "CoreWeave Inc",
+            "quantity": 71,
+            "amount": 4058270,
+            "weight": 0.61
+          },
+          {
+            "code": "MRVL US EQUITY",
+            "name": "Marvell Technology Inc",
+            "quantity": 23,
+            "amount": 4043393,
+            "weight": 0.61
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 40,
+            "amount": 3953445,
+            "weight": 0.59
+          },
+          {
+            "code": "COIN US EQUITY",
+            "name": "Coinbase Global Inc",
+            "quantity": 28,
+            "amount": 3899415,
+            "weight": 0.58
+          },
+          {
+            "code": "NBIS US EQUITY",
+            "name": "Nebius Group NV",
+            "quantity": 34,
+            "amount": 3879946,
+            "weight": 0.58
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 6,
+            "amount": 3839423,
+            "weight": 0.58
+          },
+          {
+            "code": "BSP US EQUITY",
+            "name": "Bending Spoons SpA",
+            "quantity": 61,
+            "amount": 3791368,
+            "weight": 0.57
+          },
+          {
+            "code": "HOOD US EQUITY",
+            "name": "Robinhood Markets Inc",
+            "quantity": 41,
+            "amount": 3621235,
+            "weight": 0.54
+          }
         ]
       }
     },
@@ -578384,6 +580328,2076 @@
             "quantity": 24,
             "amount": 5848137,
             "weight": 0.69
+          }
+        ],
+        "2026-11-20": [
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 75,
+            "amount": 52881465,
+            "weight": 6.25
+          },
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 52345847,
+            "weight": 6.19
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 61,
+            "amount": 41237567,
+            "weight": 4.87
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 36158377,
+            "weight": 4.27
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 35561553,
+            "weight": 4.2
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 30819358,
+            "weight": 3.64
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 26625429,
+            "weight": 3.15
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 71,
+            "amount": 26364856,
+            "weight": 3.12
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2012,
+            "amount": 25160060,
+            "weight": 2.97
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 20140974,
+            "weight": 2.38
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 20040227,
+            "weight": 2.37
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 703,
+            "amount": 19864533,
+            "weight": 2.35
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 19341445,
+            "weight": 2.29
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 26,
+            "amount": 19056000,
+            "weight": 2.25
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 18882861,
+            "weight": 2.23
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 72,
+            "amount": 18232704,
+            "weight": 2.16
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 18035278,
+            "weight": 2.13
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 149,
+            "amount": 17952220,
+            "weight": 2.12
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 17601961,
+            "amount": 17601961,
+            "weight": 2.08
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 17362245,
+            "weight": 2.05
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 17107151,
+            "weight": 2.02
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 139,
+            "amount": 15597481,
+            "weight": 1.84
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 15,
+            "amount": 15485589,
+            "weight": 1.83
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 68,
+            "amount": 15463431,
+            "weight": 1.83
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 14659659,
+            "weight": 1.73
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 13036793,
+            "weight": 1.54
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 12989963,
+            "weight": 1.54
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 12639069,
+            "weight": 1.49
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 12390000,
+            "weight": 1.46
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 39,
+            "amount": 12294746,
+            "weight": 1.45
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 12126496,
+            "weight": 1.43
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 74,
+            "amount": 11954093,
+            "weight": 1.41
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 45,
+            "amount": 11707258,
+            "weight": 1.38
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 25,
+            "amount": 11302340,
+            "weight": 1.34
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 11115488,
+            "weight": 1.31
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 11042724,
+            "weight": 1.31
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 870,
+            "amount": 10000486,
+            "weight": 1.18
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15638,
+            "amount": 9239663,
+            "weight": 1.09
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8807260,
+            "weight": 1.04
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8702482,
+            "weight": 1.03
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 203,
+            "amount": 8636980,
+            "weight": 1.02
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 8475957,
+            "weight": 1.0
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 8162872,
+            "weight": 0.97
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7570945,
+            "weight": 0.9
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 7557020,
+            "weight": 0.89
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 7369131,
+            "weight": 0.87
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 230,
+            "amount": 7182532,
+            "weight": 0.85
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5664204,
+            "weight": 0.67
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "ANTHROPIC PBC-CL A",
+            "quantity": 38,
+            "amount": 4194820,
+            "weight": 0.5
+          }
+        ],
+        "2026-11-23": [
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 50552975,
+            "weight": 6.1
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 75,
+            "amount": 49024175,
+            "weight": 5.92
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 62,
+            "amount": 41281364,
+            "weight": 4.98
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 35543254,
+            "weight": 4.29
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 35000369,
+            "weight": 4.22
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 31389275,
+            "weight": 3.79
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 71,
+            "amount": 25711721,
+            "weight": 3.1
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 25701860,
+            "weight": 3.1
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2013,
+            "amount": 23753400,
+            "weight": 2.87
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 20623498,
+            "weight": 2.49
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 703,
+            "amount": 20138707,
+            "weight": 2.43
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 19795428,
+            "weight": 2.39
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 18737358,
+            "weight": 2.26
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 26,
+            "amount": 18591753,
+            "weight": 2.24
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 37,
+            "amount": 18510605,
+            "weight": 2.23
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 149,
+            "amount": 17693466,
+            "weight": 2.14
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 72,
+            "amount": 17635595,
+            "weight": 2.13
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 17526721,
+            "weight": 2.12
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 16936655,
+            "weight": 2.04
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 16508938,
+            "weight": 1.99
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 139,
+            "amount": 15473316,
+            "weight": 1.87
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 122,
+            "amount": 15387933,
+            "weight": 1.86
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 68,
+            "amount": 15274743,
+            "weight": 1.84
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 15134481,
+            "amount": 15134481,
+            "weight": 1.83
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 14334753,
+            "weight": 1.73
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 13236945,
+            "weight": 1.6
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 39,
+            "amount": 12687138,
+            "weight": 1.53
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 12685081,
+            "weight": 1.53
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 12479397,
+            "weight": 1.51
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 45,
+            "amount": 12437683,
+            "weight": 1.5
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 12413177,
+            "weight": 1.5
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 25,
+            "amount": 12083590,
+            "weight": 1.46
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 74,
+            "amount": 11590572,
+            "weight": 1.4
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 11500165,
+            "weight": 1.39
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 10836000,
+            "weight": 1.31
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 10728216,
+            "weight": 1.29
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 871,
+            "amount": 9916676,
+            "weight": 1.2
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15647,
+            "amount": 9054039,
+            "weight": 1.09
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8730463,
+            "weight": 1.05
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8640991,
+            "weight": 1.04
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 8337487,
+            "weight": 1.01
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 8174416,
+            "weight": 0.99
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 7753300,
+            "weight": 0.94
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 203,
+            "amount": 7584110,
+            "weight": 0.92
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7244822,
+            "weight": 0.87
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 231,
+            "amount": 7009718,
+            "weight": 0.85
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 6927689,
+            "weight": 0.84
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5559447,
+            "weight": 0.67
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 38,
+            "amount": 4933865,
+            "weight": 0.6
+          }
+        ],
+        "2026-11-24": [
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 48832670,
+            "weight": 6.22
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 62,
+            "amount": 40431159,
+            "weight": 5.15
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 68,
+            "amount": 38840682,
+            "weight": 4.95
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 35342634,
+            "weight": 4.5
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 33817756,
+            "weight": 4.31
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 29261615,
+            "weight": 3.73
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 26195197,
+            "weight": 3.34
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 72,
+            "amount": 25582867,
+            "weight": 3.26
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2017,
+            "amount": 24667910,
+            "weight": 3.14
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 704,
+            "amount": 19864797,
+            "weight": 2.53
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 19804326,
+            "weight": 2.52
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 19117917,
+            "weight": 2.44
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 18474052,
+            "weight": 2.35
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 73,
+            "amount": 17746041,
+            "weight": 2.26
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 150,
+            "amount": 17687144,
+            "weight": 2.25
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 16606360,
+            "weight": 2.12
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 15776262,
+            "weight": 2.01
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 51,
+            "amount": 15748968,
+            "weight": 2.01
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 61,
+            "amount": 15718846,
+            "weight": 2.0
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 15710529,
+            "weight": 2.0
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 15660576,
+            "amount": 15660576,
+            "weight": 2.0
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 15442264,
+            "weight": 1.97
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 140,
+            "amount": 15277580,
+            "weight": 1.95
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 28,
+            "amount": 13032295,
+            "weight": 1.66
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 12545537,
+            "weight": 1.6
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 11929438,
+            "weight": 1.52
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 19,
+            "amount": 11776974,
+            "weight": 1.5
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 11686705,
+            "weight": 1.49
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 11462961,
+            "weight": 1.46
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 11054388,
+            "weight": 1.41
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 10892000,
+            "weight": 1.39
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 90,
+            "amount": 10769757,
+            "weight": 1.37
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 101,
+            "amount": 10771560,
+            "weight": 1.37
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 56,
+            "amount": 10731991,
+            "weight": 1.37
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 10191410,
+            "weight": 1.3
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 9292295,
+            "weight": 1.18
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 873,
+            "amount": 8678868,
+            "weight": 1.11
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8443369,
+            "weight": 1.08
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15675,
+            "amount": 8397160,
+            "weight": 1.07
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 54,
+            "amount": 8400919,
+            "weight": 1.07
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8062883,
+            "weight": 1.03
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 204,
+            "amount": 7616394,
+            "weight": 0.97
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 7394524,
+            "weight": 0.94
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 7374697,
+            "weight": 0.94
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7294778,
+            "weight": 0.93
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 6813955,
+            "weight": 0.87
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 6717252,
+            "weight": 0.86
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 231,
+            "amount": 6441908,
+            "weight": 0.82
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5637275,
+            "weight": 0.72
+          }
+        ],
+        "2026-11-25": [
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 50396823,
+            "weight": 6.05
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 68,
+            "amount": 41393279,
+            "weight": 4.97
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 62,
+            "amount": 40990184,
+            "weight": 4.92
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 36595166,
+            "weight": 4.39
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 35987059,
+            "weight": 4.32
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 32190886,
+            "weight": 3.87
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 72,
+            "amount": 27017357,
+            "weight": 3.24
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 26259384,
+            "weight": 3.15
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2017,
+            "amount": 25625985,
+            "weight": 3.08
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 22184260,
+            "weight": 2.66
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 704,
+            "amount": 19767215,
+            "weight": 2.37
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 19679798,
+            "weight": 2.36
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 18840047,
+            "weight": 2.26
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 18708416,
+            "amount": 18708416,
+            "weight": 2.25
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 150,
+            "amount": 18468739,
+            "weight": 2.22
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 73,
+            "amount": 18174189,
+            "weight": 2.18
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 17648801,
+            "weight": 2.12
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 17571479,
+            "weight": 2.11
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 61,
+            "amount": 16891526,
+            "weight": 2.03
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 16751031,
+            "weight": 2.01
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 140,
+            "amount": 16170013,
+            "weight": 1.94
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 16131110,
+            "weight": 1.94
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 15015012,
+            "weight": 1.8
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 28,
+            "amount": 14488362,
+            "weight": 1.74
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 51,
+            "amount": 14306587,
+            "weight": 1.72
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 19,
+            "amount": 13884738,
+            "weight": 1.67
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 13265462,
+            "weight": 1.59
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 13003103,
+            "weight": 1.56
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 56,
+            "amount": 12640575,
+            "weight": 1.52
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 12185971,
+            "weight": 1.46
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 12012000,
+            "weight": 1.44
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 101,
+            "amount": 11891932,
+            "weight": 1.43
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 11728803,
+            "weight": 1.41
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 11571823,
+            "weight": 1.39
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 11406651,
+            "weight": 1.37
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 90,
+            "amount": 10588314,
+            "weight": 1.27
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 873,
+            "amount": 9003242,
+            "weight": 1.08
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8755562,
+            "weight": 1.05
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8652573,
+            "weight": 1.04
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 54,
+            "amount": 8527676,
+            "weight": 1.02
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 204,
+            "amount": 8215488,
+            "weight": 0.99
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15675,
+            "amount": 8129761,
+            "weight": 0.98
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7652109,
+            "weight": 0.92
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 7576371,
+            "weight": 0.91
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 7457770,
+            "weight": 0.9
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 7358200,
+            "weight": 0.88
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 231,
+            "amount": 7237603,
+            "weight": 0.87
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 7179786,
+            "weight": 0.86
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5672875,
+            "weight": 0.68
+          }
+        ],
+        "2026-11-26": [
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 49814761,
+            "weight": 6.1
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 62,
+            "amount": 41316912,
+            "weight": 5.06
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 68,
+            "amount": 37747089,
+            "weight": 4.62
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 37028719,
+            "weight": 4.53
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 35293587,
+            "weight": 4.32
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 32128269,
+            "weight": 3.93
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 27460595,
+            "weight": 3.36
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 72,
+            "amount": 26748162,
+            "weight": 3.28
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2017,
+            "amount": 23992215,
+            "weight": 2.94
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 20480253,
+            "weight": 2.51
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 20389238,
+            "weight": 2.5
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 704,
+            "amount": 19961319,
+            "weight": 2.44
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 19347117,
+            "weight": 2.37
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 73,
+            "amount": 18949838,
+            "weight": 2.32
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 150,
+            "amount": 18483775,
+            "weight": 2.26
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 18364544,
+            "amount": 18364544,
+            "weight": 2.25
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 17429416,
+            "weight": 2.13
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 16885635,
+            "weight": 2.07
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 16749892,
+            "weight": 2.05
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 61,
+            "amount": 16233001,
+            "weight": 1.99
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 16120629,
+            "weight": 1.97
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 140,
+            "amount": 15957753,
+            "weight": 1.95
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 28,
+            "amount": 14467660,
+            "weight": 1.77
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 51,
+            "amount": 14444584,
+            "weight": 1.77
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 13537038,
+            "weight": 1.66
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 13108314,
+            "weight": 1.61
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 12562170,
+            "weight": 1.54
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 19,
+            "amount": 12431692,
+            "weight": 1.52
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 12313275,
+            "weight": 1.51
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 56,
+            "amount": 11765035,
+            "weight": 1.44
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 11478852,
+            "weight": 1.41
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 11094079,
+            "weight": 1.36
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 10671119,
+            "weight": 1.31
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 101,
+            "amount": 10574946,
+            "weight": 1.3
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 10570000,
+            "weight": 1.29
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 90,
+            "amount": 9901331,
+            "weight": 1.21
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 873,
+            "amount": 9408021,
+            "weight": 1.15
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8629522,
+            "weight": 1.06
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8319780,
+            "weight": 1.02
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 204,
+            "amount": 8310808,
+            "weight": 1.02
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 8276140,
+            "weight": 1.01
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 54,
+            "amount": 8252056,
+            "weight": 1.01
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15675,
+            "amount": 7962797,
+            "weight": 0.98
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7792225,
+            "weight": 0.95
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 7279391,
+            "weight": 0.89
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 7035265,
+            "weight": 0.86
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 231,
+            "amount": 6950254,
+            "weight": 0.85
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 6811367,
+            "weight": 0.83
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5777801,
+            "weight": 0.71
+          }
+        ],
+        "2026-11-27": [
+          {
+            "code": "AMZN US EQUITY",
+            "name": "Amazon.com Inc",
+            "quantity": 147,
+            "amount": 48244835,
+            "weight": 5.93
+          },
+          {
+            "code": "MSFT US EQUITY",
+            "name": "Microsoft Corp",
+            "quantity": 62,
+            "amount": 40785398,
+            "weight": 5.02
+          },
+          {
+            "code": "IBM US EQUITY",
+            "name": "International Business Machines Corp",
+            "quantity": 117,
+            "amount": 38248138,
+            "weight": 4.71
+          },
+          {
+            "code": "AMD US EQUITY",
+            "name": "Advanced Micro Devices Inc",
+            "quantity": 68,
+            "amount": 37072000,
+            "weight": 4.56
+          },
+          {
+            "code": "NQZ6 INDEX",
+            "name": "NASDAQ 100 E-MINI INDEX DEC 2026",
+            "quantity": 0,
+            "amount": 35044805,
+            "weight": 4.31
+          },
+          {
+            "code": "QCOM US EQUITY",
+            "name": "QUALCOMM Inc",
+            "quantity": 145,
+            "amount": 32836668,
+            "weight": 4.04
+          },
+          {
+            "code": "ACN US EQUITY",
+            "name": "Accenture PLC",
+            "quantity": 88,
+            "amount": 28415721,
+            "weight": 3.5
+          },
+          {
+            "code": "GOOG US EQUITY",
+            "name": "Alphabet Inc",
+            "quantity": 72,
+            "amount": 26196828,
+            "weight": 3.22
+          },
+          {
+            "code": "0043Y0",
+            "name": "TIME 차이나AI테크액티브",
+            "quantity": 2017,
+            "amount": 24556975,
+            "weight": 3.02
+          },
+          {
+            "code": "ROP US EQUITY",
+            "name": "Roper Technologies Inc",
+            "quantity": 32,
+            "amount": 20756638,
+            "weight": 2.55
+          },
+          {
+            "code": "6702 JP EQUITY",
+            "name": "Fujitsu Ltd",
+            "quantity": 704,
+            "amount": 20425974,
+            "weight": 2.51
+          },
+          {
+            "code": "INTC US EQUITY",
+            "name": "Intel Corp",
+            "quantity": 277,
+            "amount": 20258912,
+            "weight": 2.49
+          },
+          {
+            "code": "SAP US EQUITY",
+            "name": "SAP SE",
+            "quantity": 69,
+            "amount": 19397355,
+            "weight": 2.39
+          },
+          {
+            "code": "CRM US EQUITY",
+            "name": "Salesforce Inc",
+            "quantity": 73,
+            "amount": 19329952,
+            "weight": 2.38
+          },
+          {
+            "code": "NOW US EQUITY",
+            "name": "ServiceNow Inc",
+            "quantity": 150,
+            "amount": 18561484,
+            "weight": 2.28
+          },
+          {
+            "code": "CASH",
+            "name": "현금",
+            "quantity": 18240030,
+            "amount": 18240030,
+            "weight": 2.24
+          },
+          {
+            "code": "META US EQUITY",
+            "name": "Meta Platforms Inc",
+            "quantity": 22,
+            "amount": 18015784,
+            "weight": 2.22
+          },
+          {
+            "code": "TSM US EQUITY",
+            "name": "Taiwan Semiconductor Manufacturing Co Ltd",
+            "quantity": 36,
+            "amount": 16547757,
+            "weight": 2.04
+          },
+          {
+            "code": "SNOW US EQUITY",
+            "name": "Snowflake Inc",
+            "quantity": 46,
+            "amount": 16535511,
+            "weight": 2.03
+          },
+          {
+            "code": "OKTA US EQUITY",
+            "name": "Okta Inc",
+            "quantity": 61,
+            "amount": 16525911,
+            "weight": 2.03
+          },
+          {
+            "code": "PANW US EQUITY",
+            "name": "Palo Alto Networks Inc",
+            "quantity": 34,
+            "amount": 16258432,
+            "weight": 2.0
+          },
+          {
+            "code": "BABA US EQUITY",
+            "name": "Alibaba Group Holding Ltd",
+            "quantity": 140,
+            "amount": 16214982,
+            "weight": 2.0
+          },
+          {
+            "code": "CRWD US EQUITY",
+            "name": "Crowdstrike Holdings Inc",
+            "quantity": 51,
+            "amount": 14332382,
+            "weight": 1.76
+          },
+          {
+            "code": "TSLA US EQUITY",
+            "name": "Tesla Inc",
+            "quantity": 28,
+            "amount": 14291591,
+            "weight": 1.76
+          },
+          {
+            "code": "SKHY US EQUITY",
+            "name": "SK hynix Inc",
+            "quantity": 90,
+            "amount": 13430491,
+            "weight": 1.65
+          },
+          {
+            "code": "ASML US EQUITY",
+            "name": "ASML Holding NV",
+            "quantity": 7,
+            "amount": 12247518,
+            "weight": 1.51
+          },
+          {
+            "code": "LITE US EQUITY",
+            "name": "Lumentum Holdings Inc",
+            "quantity": 19,
+            "amount": 12158175,
+            "weight": 1.5
+          },
+          {
+            "code": "STX US EQUITY",
+            "name": "Seagate Technology Holdings PLC",
+            "quantity": 19,
+            "amount": 12049752,
+            "weight": 1.48
+          },
+          {
+            "code": "BE US EQUITY",
+            "name": "Bloom Energy Corp",
+            "quantity": 56,
+            "amount": 11495982,
+            "weight": 1.41
+          },
+          {
+            "code": "6981 JP EQUITY",
+            "name": "Murata Manufacturing Co Ltd",
+            "quantity": 288,
+            "amount": 11250717,
+            "weight": 1.38
+          },
+          {
+            "code": "NVDA US EQUITY",
+            "name": "NVIDIA Corp",
+            "quantity": 55,
+            "amount": 11025581,
+            "weight": 1.36
+          },
+          {
+            "code": "009150",
+            "name": "삼성전기",
+            "quantity": 14,
+            "amount": 10976000,
+            "weight": 1.35
+          },
+          {
+            "code": "ANET US EQUITY",
+            "name": "Arista Networks Inc",
+            "quantity": 49,
+            "amount": 10789279,
+            "weight": 1.33
+          },
+          {
+            "code": "WDC US EQUITY",
+            "name": "Western Digital Corp",
+            "quantity": 29,
+            "amount": 10608739,
+            "weight": 1.31
+          },
+          {
+            "code": "ANT US EQUITY",
+            "name": "Anthropic PBC",
+            "quantity": 90,
+            "amount": 10004591,
+            "weight": 1.23
+          },
+          {
+            "code": "SNDK US EQUITY",
+            "name": "Sandisk Corp",
+            "quantity": 101,
+            "amount": 9982450,
+            "weight": 1.23
+          },
+          {
+            "code": "QNT US EQUITY",
+            "name": "Quantinuum Inc",
+            "quantity": 204,
+            "amount": 8899361,
+            "weight": 1.1
+          },
+          {
+            "code": "BKR US EQUITY",
+            "name": "Baker Hughes Co",
+            "quantity": 140,
+            "amount": 8714660,
+            "weight": 1.07
+          },
+          {
+            "code": "NTAP US EQUITY",
+            "name": "NetApp Inc",
+            "quantity": 38,
+            "amount": 8418729,
+            "weight": 1.04
+          },
+          {
+            "code": "EBAY US EQUITY",
+            "name": "eBay Inc",
+            "quantity": 54,
+            "amount": 8377320,
+            "weight": 1.03
+          },
+          {
+            "code": "9880 HK EQUITY",
+            "name": "UBTech Robotics Corp Ltd",
+            "quantity": 873,
+            "amount": 8308674,
+            "weight": 1.02
+          },
+          {
+            "code": "MELI US EQUITY",
+            "name": "MercadoLibre Inc",
+            "quantity": 4,
+            "amount": 7880574,
+            "weight": 0.97
+          },
+          {
+            "code": "9660 HK EQUITY",
+            "name": "Horizon Robotics",
+            "quantity": 15675,
+            "amount": 7640525,
+            "weight": 0.94
+          },
+          {
+            "code": "IONQ US EQUITY",
+            "name": "IonQ Inc",
+            "quantity": 231,
+            "amount": 7301253,
+            "weight": 0.9
+          },
+          {
+            "code": "AVGO US EQUITY",
+            "name": "Broadcom Inc",
+            "quantity": 18,
+            "amount": 7271364,
+            "weight": 0.89
+          },
+          {
+            "code": "6857 JP EQUITY",
+            "name": "Advantest Corp",
+            "quantity": 36,
+            "amount": 7207756,
+            "weight": 0.89
+          },
+          {
+            "code": "TWLO US EQUITY",
+            "name": "Twilio Inc",
+            "quantity": 29,
+            "amount": 7039655,
+            "weight": 0.87
+          },
+          {
+            "code": "P US EQUITY",
+            "name": "Everpure Inc",
+            "quantity": 55,
+            "amount": 6992714,
+            "weight": 0.86
+          },
+          {
+            "code": "WDAY US EQUITY",
+            "name": "Workday Inc",
+            "quantity": 24,
+            "amount": 5814642,
+            "weight": 0.72
           }
         ]
       }
